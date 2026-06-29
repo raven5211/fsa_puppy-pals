@@ -1,0 +1,51 @@
+export const puppyList = [
+  {
+    id: 1,
+    name: "Sir Waggington",
+    email: "sir-wag@email.com",
+    isCute: true,
+    age: 5,
+  },
+  {
+    id: 2,
+    name: "Fiona Penny Pickles",
+    email: "pick-your-pennies@email.com",
+    isCute: true,
+    age: 6,
+  },
+  {
+    id: 3,
+    name: "Professor Wagglesworth",
+    email: "waggie@email.com",
+    isCute: false,
+    age: 6,
+  },
+  {
+    id: 4,
+    name: "Sergeant Barkowitz",
+    email: "the-sarge@email.com",
+    isCute: false,
+    age: 4,
+  },
+  {
+    id: 5,
+    name: "Captain Sniffer",
+    email: "capn-sniff@email.com",
+    isCute: false,
+    age: 7,
+  },
+  {
+    id: 6,
+    name: "Miss Furbulous",
+    email: "miss-furby@email.com",
+    isCute: true,
+    age: 1,
+  },
+  {
+    id: 7,
+    name: "Alfred von Wigglebottom",
+    email: "alfie@email.com",
+    isCute: true,
+    age: 2,
+  },
+];
